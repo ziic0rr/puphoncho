@@ -1,21 +1,13 @@
-$\color{#B9C2FA}{\textsf{     free to use DOORS The Archives usernames!! ♡}}$
+$\color{#B9C2FA}{\textsf{     free to use fandom usernames!! ♡}}$
 
 ![image alt](Untitled50_20261215172220.png)
 
 <details>
-<summary>$\color{#B9C2FA}{\textsf{Honcho}}$</summary>
+<summary>$\color{#B9C2FA}{\textsf{DOORS}}$</summary>
 
 
 ---
-# $\color{#B9C2FA}{\textsf{age + pet regressions (puppy)}}$
-- $\color{#B9C2FA}{\textsf{HonchosPup}}$
-- $\color{#B9C2FA}{\textsf{LilBorkyHoncho}}$
-- $\color{#B9C2FA}{\textsf{SmolHonchoPup}}$
-- $\color{#B9C2FA}{\textsf{TinyMailPup}}$
-- $\color{#B9C2FA}{\textsf{ArchivePuppy}}$
-- $\color{#B9C2FA}{\textsf{HonchosLilWoof}}$
-- $\color{#B9C2FA}{\textsf{SmolYipHoncho}}$
-- $\color{#B9C2FA}{\textsf{ClassicArchivePup}}$
+# placeholder
 
 
 
