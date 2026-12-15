@@ -7,15 +7,15 @@ $\color{#B9C2FA}{\textsf{     free to use DOORS The Archives usernames!! ♡}}$
 
 
 ---
-# for age + pet regressor (puppy)
-- HonchosPup
-- LilBorkyHoncho
-- SmolHonchoPup
-- TinyMailPup
-- ArchivePuppy
-- HonchosLilWoof
-- SmolYipHoncho
-- ClassicArchivePup
+# $\color{#B9C2FA}{\textsf{age + pet regressions (puppy)}}$
+- $\color{#B9C2FA}{\textsf{HonchosPup}}$
+- $\color{#B9C2FA}{\textsf{LilBorkyHoncho}}$
+- $\color{#B9C2FA}{\textsf{SmolHonchoPup}}$
+- $\color{#B9C2FA}{\textsf{TinyMailPup}}$
+- $\color{#B9C2FA}{\textsf{ArchivePuppy}}$
+- $\color{#B9C2FA}{\textsf{HonchosLilWoof}}$
+- $\color{#B9C2FA}{\textsf{SmolYipHoncho}}$
+- $\color{#B9C2FA}{\textsf{ClassicArchivePup}}$
 
 
 
