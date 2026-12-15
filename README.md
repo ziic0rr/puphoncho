@@ -7,7 +7,15 @@ $\color{#B9C2FA}{\textsf{     free to use DOORS The Archives usernames!! ♡}}$
 
 
 ---
-# test
+# for age + pet regressor (puppy)
+- HonchosPup
+- LilBorkyHoncho
+- SmolHonchoPup
+- TinyMailPup
+- ArchivePuppy
+- HonchosLilWoof
+- SmolYipHoncho
+- ClassicArchivePup
 
 
 
