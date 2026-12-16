@@ -1,5 +1,9 @@
 $\color{#B9C2FA}{\textsf{     free to use fandom usernames!! ♡}}$
 
+$\color{#B9C2FA}{\textsf{if some are used, dont blame/send harassment on me or the user!}}$
+
+$\color{#B9C2FA}{\textsf{ (you are free to edit these users too) }}$
+
 ![image alt](Untitled50_20261215172220.png)
 
 <details>
@@ -7,7 +11,17 @@ $\color{#B9C2FA}{\textsf{     free to use fandom usernames!! ♡}}$
 
 
 ---
-# placeholder
+# $\color{#B9C2FA}{\textsf{Seek}}$
+- $\color{#B9C2FA}{\textsf{seekinthedark}}$
+- $\color{#B9C2FA}{\textsf{inkiyerunner}}$
+- $\color{#B9C2FA}{\textsf{sludgechaser}}$
+
+# $\color{#B9C2FA}{\textsf{The Figure}}$
+- $\color{#B9C2FA}{\textsf{blindlibrarian}}$
+- $\color{#B9C2FA}{\textsf{door50heartbeat}}$
+- $\color{#B9C2FA}{\textsf{fleshandstatic}}$
+
+work in progress...
 
 
 
