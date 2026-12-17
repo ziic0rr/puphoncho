@@ -3,21 +3,16 @@
 
 ![image alt](Untitled50_20261215172220.png)
 
+<div align="center">
+
 <details>
-<summary>$\color{#B9C2FA}{\textsf{do not interact}}$</summary>
-
-
----
-$\color{#B9C2FA}{\textsf{basic dni,}}$
-
-$\color{#B9C2FA}{\textsf{bitzofcode, Retroliker, Geoware-s, PuzzlePiecess}}$
-
-!! please DO NOT talk about me around them, do not harass any of us !! 
-
-
-
-
+  <summary><b>$\color{#B9C2FA}{\textsbf{links}}$</b></summary>
+  <br>
+  h
 </details>
+
+</div>
+
 
 
 ![image alt](Untitled45_20261217092910.png)
