@@ -3,10 +3,13 @@
 ![image alt](Untitled50_20261215172220.png)
 
 <details>
-<summary>$\color{#B9C2FA}{\textsf{?}}$</summary>
+<summary>$\color{#B9C2FA}{\textsf{do not interact}}$</summary>
 
 
 ---
+$\color{#B9C2FA}{\textsf{basic dni,}}$
+
+$\color{#B9C2FA}{\textsf{bitzofcode, Retroliker, Geoware-s, PuzzlePiecess}}$
 
 
 
