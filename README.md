@@ -6,7 +6,7 @@
 <div align="center">
 
 <details>
-  <summary><b>$\color{#B9C2FA}{\textsbf{links}}$</b></summary>
+  <summary><b>hhhh</b></summary>
   <br>
   h
 </details>
