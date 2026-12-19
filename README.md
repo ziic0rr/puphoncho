@@ -8,7 +8,7 @@
 <details>
   <summary><b>links</b></summary>
   <br>
-  <a href="https://ziic0rr.straw.page/">unfinished strawp</a>
+  <a href="https://ziinede.straw.page/">unfinished strawp</a>
   <br><br>
   <a href="https://ziic0rr.atabook.org/">atabook</a>
 </details>
